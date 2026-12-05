@@ -1,0 +1,10 @@
+SIMULADOR DE AVALIACAO EM FISIOTERAPIA
+
+1. Coloca esta pasta num sitio fixo (ex.: Documentos). Nao a movas depois.
+2. Duplo clique em Instalar.bat (so uma vez).
+3. Abre sempre pelo icone 'Simulador de fisioterapia' no ambiente de trabalho.
+
+Com internet, o atalho descarrega sozinho a versao mais recente do GitHub.
+Sem internet, abre a ultima versao guardada.
+
+Se aparecer um aviso azul do Windows: Mais informacoes > Executar mesmo assim.
